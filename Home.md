@@ -1,4 +1,4 @@
-# Welcome to the development blog!
+# Welcome to the Breakout!
 This the development blog for Breakout, the classic Atari-2600 game originally made by Steve Jobs and Steve Wozniac in 1976. Yes, these are the Steves' behind Apple, which is the reason for this game's ongoing popularity. You might still not know exactly what game I'm talking about so let me give you a referance:
 
 ![Image of Breakout](https://upload.wikimedia.org/wikipedia/en/thumb/2/2b/Breakout2600.svg/240px-Breakout2600.svg.png)
